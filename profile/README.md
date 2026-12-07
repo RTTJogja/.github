@@ -3,13 +3,14 @@
 </p>
 
 <p align="center">
-  A community focused on encouraging entrepreneurship in Jogja.
+  <strong>Create More Entrepreneurs.</strong><br>
+  We solve real problems, inside our community and with our partners.
 </p>
 
 <p align="center">
   <a href="https://rttjogja.github.io/"><img src="https://img.shields.io/badge/WEBSITE-E76F51?style=for-the-badge" alt="RTTJogja website"></a>
   <a href="https://github.com/orgs/RTTJogja/repositories"><img src="https://img.shields.io/badge/PUBLIC_WORK-EXPLORE-168C8C?style=for-the-badge" alt="Explore public work"></a>
-  <a href="mailto:rttjogja@gmail.com"><img src="https://img.shields.io/badge/CONTACT-EMAIL-F4A261?style=for-the-badge" alt="Email RTT Jogja"></a>
+  <a href="https://ig.me/m/rttjogja"><img src="https://img.shields.io/badge/CONTACT-INSTAGRAM_DM-F4A261?style=for-the-badge" alt="Message RTT Jogja on Instagram"></a>
 </p>
 
 ## Building in Public
